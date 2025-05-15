@@ -1,3 +1,13 @@
+https://youtu.be/2p3EqUVDb0A?si=bVS5WhkcexI0pYBV
+
+https://youtube.com/shorts/Eq_LF9MTlCQ?si=oXSIZEV4h1_7r706
+
+https://youtu.be/4DbrWAGDADs?si=xJ4ffWV8xlyluNSa
+
+https://youtube.com/shorts/RtsY05yNgdc?si=I20tqjpdYokKXkFK
+
+https://youtu.be/WU0g_0SETgs?si=OyiTKXXL_8Y7IUs5
+
 # ## Imagine You’re Sorting Balls by Colour
    1.Look at the Ball: You pick up a ball and see what color it is.
 
@@ -51,7 +61,6 @@ If the ball is shiny, the light might reflect and trick the sensor.
 
 # In Simple Words:
 Colour sorting is just a robot version of what humans do with their eyes and hands—look at the color and put the ball in the right place.
-
 
 
 
