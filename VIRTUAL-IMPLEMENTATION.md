@@ -26,6 +26,7 @@ Arduino processes the RGB values.
 
 Based on the colour, servo moves to a virtual bin position.
 
-LEDs indicate which bin was selected.
+LEDs indicate the machine is on or off
+
 
 
