@@ -1,11 +1,4 @@
-# 1. Purpose of the Motor
-In a colour sorting project, the motor is used to:
 
-Move a sorting arm (e.g., servo,DC)
-
-SLIDER
-
-Place the object in the right bin based on detected colour
 ## dc motor section 
 pully 1 =mass=26g
 
@@ -13,7 +6,7 @@ pully 2=mass=25g(above the dc motor)
 
 ## nylon rod
 
-h=12.8m
+h=12.8cm
 
 r=1cm
 
@@ -44,11 +37,11 @@ v=0.942 for one hole
 
 nine holes = 9*0.942
           
- v= 8.478cm^2
+ v= 8.478cm^3
 
 volume of rotating disk = 52.9845-8.478
 
-v=44.5047cm^2
+v=44.5047cm^3
 
 d=1.85g/cm^3
 
@@ -60,9 +53,9 @@ m=52.737g
 
 m=146.67 g
 
-m=0.14467 g
+m=0.14467 kg
 
-distance (r)= 13=0.13m
+distance (r)= 13cm=0.13m
 
 sofcity factor =1.5
 
@@ -81,25 +74,29 @@ dc geard motor selected 60 rpm
 ## slider 
  2*(18*2.5*0.5)+(18*4*0.2) 
 
-slide walls = l= 18 cm 
+slide walls 
+ l= 18 cm 
 
  b= 2.5 cm 
 
  t= 0.2 cm 
 
-slider base = l= 18 
+slider base = 
+  l= 18cm
   
  b= 4 cm 
 
- t= 0.5 cm 
+ t= 0.2cm 
 
 v.of slider = 
   
 
  32.4+8
 
- = 40.4i.185
-
+ v = 40.4cm^3
+d= 1.185g/cm^3
+m= v*d
+m=47.874g
  m=0.0478 kg 
 
 distance (v)= 0.18 cm
