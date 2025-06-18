@@ -11,7 +11,7 @@ pully 1 =mass=26g
 
 pully 2=mass=25g(above the dc motor)
 
-### nylon rod
+## nylon rod
 
 h=12.8m
 
@@ -26,7 +26,7 @@ d=1.13 g/cm^2
 m=d*v
 
 m=42.93g
-### rotating disk
+## rotating disk
 
 h=0.3cm
 
