@@ -113,6 +113,29 @@ t=1.2906 kg-cm
 
 servo motor selected = tower pro  sg -90 
 
+ 
+##DC Geared moter
+ Current = 300mA
+
+No of Dc gear motor =1
+
+1x 300mA
+
+=300 MA @12V
+
+fos of Safty is 1.2
+
+300mA X1.2= 360mA @12V
+
+##servo motor
+
+Current = 650mA
+
+No of servo MOTOR =1
+
+1*650mA =650mA   @5V  
+
+1.2* 650MA = 780mA @5v
 
 
 
