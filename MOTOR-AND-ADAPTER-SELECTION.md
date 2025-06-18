@@ -54,7 +54,7 @@ d=1.85g/cm^3
 
 m=52.737g
 
- ### total mass
+ ## total mass
 
  = 52.74+42.93+26+25
 
@@ -76,6 +76,45 @@ T=2.86 kg-cm
 
 dc geard motor selected 60 rpm
 
+ # servo motor 
+
+## slider 
+ 2*(18*2.5*0.5)+(18*4*0.2) 
+
+slide walls = l= 18 cm 
+
+           b= 2.5 cm 
+
+          t= 0.2 cm 
+
+slider base = l= 18 
+  
+           b= 4 cm 
+
+           t= 0.5 cm 
+
+v.of slider = 
+  
+
+          32.4+8
+
+         = 40.4i.185
+
+     m=0.0478 kg 
+
+distance (v)= 0.18 cm
+ 
+safety factor = 1.5 
+
+t= m*g*r*safety factor 
+ 
+ = 0.12660Nm 
+
+t=0.12660*1oo/9.18 kg-cm
+
+t=1.2906 kg-cm 
+
+servo motor selected = tower pro  sg -90 
 
 
 
