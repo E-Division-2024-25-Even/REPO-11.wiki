@@ -44,7 +44,7 @@ v=0.942 for one hole
 
 nine holes = 9*0.942
           
-         v= 8.478cm^2
+ v= 8.478cm^2
 
 volume of rotating disk = 52.9845-8.478
 
@@ -56,7 +56,7 @@ m=52.737g
 
  ## total mass
 
- = 52.74+42.93+26+25
+= 52.74+42.93+26+25
 
 m=146.67 g
 
@@ -83,24 +83,24 @@ dc geard motor selected 60 rpm
 
 slide walls = l= 18 cm 
 
-           b= 2.5 cm 
+ b= 2.5 cm 
 
-          t= 0.2 cm 
+ t= 0.2 cm 
 
 slider base = l= 18 
   
-           b= 4 cm 
+ b= 4 cm 
 
-           t= 0.5 cm 
+ t= 0.5 cm 
 
 v.of slider = 
   
 
-          32.4+8
+ 32.4+8
 
-         = 40.4i.185
+ = 40.4i.185
 
-     m=0.0478 kg 
+ m=0.0478 kg 
 
 distance (v)= 0.18 cm
  
